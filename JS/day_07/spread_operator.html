@@ -1,0 +1,19 @@
+<script>
+
+
+console.log(Math.max(10,20,30,40));
+console.log(Math.min(10,20,30,40));
+
+let arr= [10,20,30,40,50];
+
+//Math.min or Math.max expects individual elements and not arrays
+console.log(Math.max(arr)); //Nan
+console.log(Math.min(arr));  // NaN
+    
+
+// ...arr breaks the array and passes each value as argument to max() or min() 
+console.log(Math.max(...arr));  //50
+console.log(Math.min(...arr));  //10
+
+//this passing of ...arr (chaning from arrays to indiviual numbers) is called the concept of spread Operator
+ </script>    

@@ -1,0 +1,27 @@
+<script>
+
+let arr1 = [10,20];
+let arr2 = arr1;    //address copy
+
+//a new array is not created, same array is referred by arr1 and arr2
+
+arr1.push(30);
+arr2.push(40);
+
+console.log('Arr1 : ', arr1);
+console.log('Arr2 : ', arr2);  // both arr1 and arr2 has same values coz they are of same array 
+
+//if we want to add only to one array the
+
+    let cars = ['Tata', 'Honda'];
+    let carsCopy = [...cars];  //spread= value copy
+
+    // a new array is created, all the values from old array are coppied
+
+    cars.push('maruthi');
+    carsCopy.push('Hyndai');
+
+    console.log(`cars: ${cars}`);           //cars: Tata,Honda,maruthi    copy by Address
+     console.log(`cars: ${carsCopy}`);      //cars: Tata,Honda,Hyndai       Copy by value
+
+ </script>    

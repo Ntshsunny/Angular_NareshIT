@@ -1,0 +1,28 @@
+<script> 
+
+let msg = `Good Morning`
+console.log(msg);
+console.warn(msg);
+console.error(msg);
+
+
+let employees = [
+    {"eid": 101, "name": "ntsh", "sal": 50000, "sex": "male"},
+    {"eid": 102, "name": "nitish", "sal": 150000, "sex": "male"},
+    {"eid": 103, "name": "sunny", "sal": 51000, "sex": "male"},
+    {"eid": 104, "name": "vijju", "sal": 550000, "sex": "female"},
+    {"eid": 105, "name": "miryala", "sal": 250000, "sex": "female"},
+]
+
+console.log(employees);
+
+console.table(employees)
+console.table(employees, ['name', 'sal']);
+
+console.time('myForLoop')
+for (let i=1; i<=1000; i++){
+
+}
+console.timeEnd('myForLoop')
+
+</script>  

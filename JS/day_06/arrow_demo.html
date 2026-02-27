@@ -1,0 +1,22 @@
+<script> 
+
+let user = {
+    firstName : 'Ntsh',
+    LastName : 'Adepu',
+
+    fullName1 : function(){
+
+        console.log('fullName1: ',this);  //this = user
+        console.log(this.LastName, this.firstName);
+    },
+
+    fullName2 : ()=>{
+        console.log('FullName2: ',this)  //this= window
+        console.log(this.firstName, this.LastName);
+    }
+    
+}
+    user.fullName1();
+    user.fullName2();
+
+</script>
